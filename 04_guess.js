@@ -90,7 +90,6 @@ function startGame() {
   newGameButton.addEventListener("click", function (e) {
     random = parseInt(Math.random() * 100 + 1);
     numGuess = 1;
-    preGuess = [];
     guessSlot.innerHTML = "";
     remaining.innerHTML = `${11 - numGuess}`;
     userInput.removeAttribute("disabled");
