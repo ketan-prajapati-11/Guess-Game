@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="04_guess.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <h1>
+        <div class="title">Guessing The Number Game</div>
+      </h1>
+
+      <div class="para">Try to Guess the Number from 1` to 100`</div>
+      <div class="para">You have 10 attempts for the guessing number</div>
+
+      <form class="form">
+        <label for="guess_field" class="guess_field">Guess The Number</label>
+        <input type="text" class="guess_data" />
+        <input type="submit" name="submit" id="subt" />
+      </form>
+      <div class="guess_paras">
+        <div class="previous">
+          Your Previous Guess: <span class="previous_guess"></span>
+        </div>
+        <div>
+          Your remaining guess left: <span class="remaining_guess">10</span>
+        </div>
+      </div>
+      <p class="lowOrHi"></p>
+    </div>
+
+    <script src="04_guess.js"></script>
+  </body>
+</html>
